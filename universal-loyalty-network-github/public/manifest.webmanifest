@@ -1,0 +1,10 @@
+{
+  "name": "Universal Loyalty Network",
+  "short_name": "ULN",
+  "description": "Your universal loyalty membership card and rewards wallet.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#173d34",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
